@@ -4,7 +4,8 @@
 **Cliente Estándar:** `mongosh` (MongoDB Shell v2.3+ basado en motor V8)  
 **Motor de Almacenamiento:** WiredTiger 8.x (Arquitectura de ultra-bajo *overhead* y alto *throughput*)  
 **Protocolo de Transporte:** MongoDB Wire Protocol (`OP_MSG` sobre TCP/TLS 1.3)
-
+Alumna: Norma Cristobal Martinez 
+Docente: Said Jair Guerra Escudero
 ---
 
 ## Bloque 1: Paradigma NoSQL y el Desajuste de Impedancia
